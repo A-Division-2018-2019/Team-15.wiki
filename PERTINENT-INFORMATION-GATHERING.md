@@ -82,10 +82,14 @@ The solution  that we can make a vending machine or we can say dispensing machin
 ## PROBLEMS IN PHARMACY -
 1.So here the main problem is TIME, in a world with lots of innovation going round we all the time and what we get is just not enough for us, so we must not waste it in standing over waiting .
 
-2.CROWD CONTROL: 
+2.CROWD CONTROL:Handling of too many customers by very less workers. 
 
 ![a](https://user-images.githubusercontent.com/42429153/45838645-dc2f4c80-bd2f-11e8-8bd3-f1b945da74a8.PNG)
-3. ACCURACY:
+
+3. ACCURACY:Too many medicines not kept in a proper way lead to confusion while selecting the medicines.
+
+![w](https://user-images.githubusercontent.com/42429153/45838764-33cdb800-bd30-11e8-9088-764789cb7afb.PNG)
+
 
 
 
