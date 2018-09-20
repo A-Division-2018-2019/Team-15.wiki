@@ -33,5 +33,17 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 ## Task 2.5 GLASS BOX REPRESENTATION: 
 ![33](https://user-images.githubusercontent.com/42432329/45839168-354bb000-bd31-11e8-8540-132352b360b3.PNG)
 
+## Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the subfunctions. 
+
+| Function | mean 1 | mean 2 | mean 3 | mean 4 |
+| -------- | ------ | ------ | -------- | --------- |
+| 1.Material | Plastic | Glass | Wood | Metal |
+| 2.Power | Electricity | Inverter | Battery | Solar |
+| 3.Display | LCD | LED | OLED | CRT |
+| 4.Medicine Input | Keypad | Touch screen | Voice command | Pointing stick |
+
+## Task 2.7:  In the above table draw the selection path showing the concepts. Draw the four conceptual models below.
+
+
 
 
