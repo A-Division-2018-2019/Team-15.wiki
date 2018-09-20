@@ -84,6 +84,12 @@ The solution  that we can make a vending machine or we can say dispensing machin
 
 2.CROWD CONTROL: 
 
+![a](https://user-images.githubusercontent.com/42429153/45838645-dc2f4c80-bd2f-11e8-8bd3-f1b945da74a8.PNG)
+3. ACCURACY:
+
+
+
+
 
 
 
