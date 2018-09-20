@@ -16,7 +16,7 @@
 |5	|Compact|
 
 
-## 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
+## 1.1.1 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 
 |Objectives|	Dispense the product/medicine|	Machine should be quick	|Manual refilling|Accuracy|compact|Score|
 |---------|---|---|----|----|---|---|	
@@ -28,15 +28,19 @@
 
 ## RANK THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE AND THE LIST IS:
 1. Dispense the product/medicine
-2 .Accuracy
+ 
+2. Accuracy
+
 3. Machine should be quick
+
 4. Manual Refilling
+
 5. compact
 
 ## PROBLEM DEFINITON VERSION 1.1
 Build a machine for usage in a pharmacy for people which should dispense the product/medicine selected by the user, should be accurate , should  have quick response , machine should be refilled manually and it should be compact .
 
-## 1.3 IDENTIFY CONSTRAINS 
+## 1.2 IDENTIFY CONSTRAINS 
 1. The machine should have a separate environment of itself(less than 30 Degree Celsius) .
 2. It should have something like a keypad or voice command or touch screen to enter or select the medicine and quantity.
 3. Billing should be done separately and not by the machine.
