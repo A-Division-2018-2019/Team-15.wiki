@@ -44,16 +44,18 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 
 ## Task 2.7:  In the above table draw the selection path showing the concepts. Draw the four conceptual models below.
  
-Concept 1 : 
+### Concept 1 : 
 ![scanner_20180910_012005](https://user-images.githubusercontent.com/42432329/45840559-de47da00-bd34-11e8-9015-dc36e79c8879.jpg)
 
-Concept 2 : 
+### Concept 2 : 
 ![4444](https://user-images.githubusercontent.com/42432329/45840825-c0c74000-bd35-11e8-9248-290552bc10bd.jpg)
 
-Concept 3 : 
+### Concept 3 : 
 ![img-20180920-wa0004 2](https://user-images.githubusercontent.com/42432329/45840924-f79d5600-bd35-11e8-8782-23528632dd45.jpg)
 
-Concept 4 :
+### Concept 4 :
+![img-20180920-wa0015](https://user-images.githubusercontent.com/42432329/45841286-f02a7c80-bd36-11e8-97f7-8852a663d478.jpg)
+
  
 
 
