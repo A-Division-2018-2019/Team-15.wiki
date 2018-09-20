@@ -90,6 +90,11 @@ The solution  that we can make a vending machine or we can say dispensing machin
 
 ![w](https://user-images.githubusercontent.com/42429153/45838764-33cdb800-bd30-11e8-9088-764789cb7afb.PNG)
 
+4. There are no proper documentation in pharmacy.
+5. Too many employees create a rush.
+6. Sometimes we get candy instead of change which we don’t like so this won’t happen again. 
+
+
 
 
 
