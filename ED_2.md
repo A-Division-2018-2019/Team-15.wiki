@@ -43,6 +43,12 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 | 4.Medicine Input | Keypad | Touch screen | Voice command | Pointing stick |
 
 ## Task 2.7:  In the above table draw the selection path showing the concepts. Draw the four conceptual models below.
+ 
+Concept 1 : 
+![scanner_20180910_012005](https://user-images.githubusercontent.com/42432329/45840559-de47da00-bd34-11e8-9015-dc36e79c8879.jpg)
+
+Concept 2 : 
+
 
 
 
