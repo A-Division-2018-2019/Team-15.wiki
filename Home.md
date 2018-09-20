@@ -4,6 +4,7 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 
 Task 2.2:  CASE DIAGRAM: 
 
---------------------------------------------------------                                                                   
+![11](https://user-images.githubusercontent.com/42432329/45836734-4265a080-bd2b-11e8-9e9d-20c5fbc58642.PNG)
+                                                               
 
                        
