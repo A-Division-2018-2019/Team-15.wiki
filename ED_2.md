@@ -47,16 +47,41 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 ### Concept 1 : 
 ![scanner_20180910_012005](https://user-images.githubusercontent.com/42432329/45840559-de47da00-bd34-11e8-9015-dc36e79c8879.jpg)
 
+1. its a machine that takes input of medicine from a keypad control.
+
+2. pushes the selected product on a conveyor belt
+
+3. later the medicine is reached to the coustomer.
+
+4. billing done mannually 
+
+5. medicine input and receive are at different stations.   
+
 ### Concept 2 : 
 ![4444](https://user-images.githubusercontent.com/42432329/45840825-c0c74000-bd35-11e8-9248-290552bc10bd.jpg)
+1.Enter medicine code on number pad.
+
+2.manually refilling and billing of medicine.
+
+3.Dispensing the medicine by rotating springs.
+
 
 ### Concept 3 : 
 ![img-20180920-wa0004 2](https://user-images.githubusercontent.com/42432329/45840924-f79d5600-bd35-11e8-8782-23528632dd45.jpg)
+1.Required Medicines are entered on the computer.
+
+2.The medicines are pushed out of the storage on the conveyer belt.
+
+3.Robotic arm pick up the medicine from the conveyer. 
 
 ### Concept 4 :
 ![img-20180920-wa0015](https://user-images.githubusercontent.com/42432329/45841286-f02a7c80-bd36-11e8-97f7-8852a663d478.jpg)
-
  
+1.medicine dispenses through hydraulic mechanism(through fluid pressure).
+
+2.Billing and refilling is done manually.
+
+3.Entering of product is by button press.
 
 
 
