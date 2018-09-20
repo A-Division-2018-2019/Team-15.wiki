@@ -6,5 +6,13 @@ Task 2.2:  CASE DIAGRAM:
 
 ![11](https://user-images.githubusercontent.com/42432329/45836734-4265a080-bd2b-11e8-9e9d-20c5fbc58642.PNG)
                                                                
+**Task 2.3: Functional Structure**
 
+| Functions | subfunctions |
+| --------- | ------------ | 
+| I. Dispencing medicine | 1.Accepting token |
+| | 2.Enter code |
+| | 3.Verifying the medicine code |
+
+| Reciept |   |
                        
