@@ -13,6 +13,21 @@ Task 2.2:  CASE DIAGRAM:
 | I. Dispencing medicine | 1.Accepting token |
 | | 2.Enter code |
 | | 3.Verifying the medicine code |
+| II.Reciept | 1.Display |
+| III.Refilling of medicine | 1.Manually |
+| IV.Payment | 1.Token |
+| | 2.Manually |
 
-| Reciept |   |
-                       
+**Task 2.4: List of inputs, outputs of the system:**
+
+| Input | Output |
+| ----- | ------ |
+| 1.Electricity | 1.  display of medicine |
+| 2.code of medicine | 2.sound |
+| 3.enter token | 3.receipt |
+
+**BLACK BOX MODEL:           **
+
+![22](https://user-images.githubusercontent.com/42432329/45838154-afc70080-bd2e-11e8-83fb-81e16a344507.PNG)
+
+
