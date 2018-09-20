@@ -1,4 +1,4 @@
-## ## # PERTINENT INFORMATION GATHERING OF DISPENSING MACHINE
+ # PERTINENT INFORMATION GATHERING OF DISPENSING MACHINE
 ## Technology 
 In my role as a clinical pharmacist, I see three areas of improvement that need to be addressed to integrate pharmacy and technology: medication history sharing, accessibility of patients’ electronic health records (EMRs), and management of the information contained within the EMRs. 
 ## Medication history
