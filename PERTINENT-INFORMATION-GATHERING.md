@@ -1,4 +1,4 @@
-# PERTINENT INFORMATION GATHERING OF DISPENSING MACHINE
+## ## # PERTINENT INFORMATION GATHERING OF DISPENSING MACHINE
 ## Technology 
 In my role as a clinical pharmacist, I see three areas of improvement that need to be addressed to integrate pharmacy and technology: medication history sharing, accessibility of patients’ electronic health records (EMRs), and management of the information contained within the EMRs. 
 ## Medication history
@@ -92,7 +92,9 @@ The solution  that we can make a vending machine or we can say dispensing machin
 
 4. There are no proper documentation in pharmacy.
 5. Too many employees create a rush.
-6. Sometimes we get candy instead of change which we don’t like so this won’t happen again. 
+6. Sometimes we get candy instead of change which we don’t like so this won’t happen again.
+## ESTIMATED COST IN OUR OVERALL PROJECT WOULD BE AROUND:
+5000Rs. We got this by seeing the prices of the parts which we would need to build the machine online. 
 
 
 
