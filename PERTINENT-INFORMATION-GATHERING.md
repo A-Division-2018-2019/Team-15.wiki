@@ -78,6 +78,13 @@ https://www.pharmacytoday.org/article/S1042-0991(15)30318-2/pdf
 ## DIRECT SOLUTION
 The solution  that we can make a vending machine or we can say dispensing machine which can dispense the product/medicine which is selected by the user . Here is what a vending machine looks like:
 
+![s](https://user-images.githubusercontent.com/42429153/45838400-42679f80-bd2f-11e8-9f99-209f96738d89.PNG)
+## PROBLEMS IN PHARMACY -
+1.So here the main problem is TIME, in a world with lots of innovation going round we all the time and what we get is just not enough for us, so we must not waste it in standing over waiting .
+
+2.CROWD CONTROL: 
+
+
 
 
 
