@@ -53,7 +53,7 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 
 3. later the medicine is reached to the customer through conveyor belt.
 
-4. billing is done manually 
+4. billing is done manually .
 
 5. medicine input and receiving are at done at different stations.   
 
