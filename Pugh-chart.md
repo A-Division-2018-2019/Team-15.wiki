@@ -8,15 +8,15 @@
 | ACCURACY | 8 |
 | COMPACT | 4 |
 ### PUGH CHART
-| OBJECTIVES | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 3 |
+| OBJECTIVES | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4 |
 | ---------- | ------------- | ------------- | ------------- | ------------- |
 | DISPENSE THE PRODUCT | 0 | DATUM | -- | - |
-| MACHINE SHOULD BE QUICK | - | DATUM | -- | + |
-| MANUAL REFILLING | ++ | DATUM | - | 0 |
+| MACHINE SHOULD BE QUICK | + | DATUM | -- | -- |
+| MANUAL REFILLING | + | DATUM | - | 0 |
 | ACCURACY | - | DATUM | - | ++ |
-| COMPACT | -- | DATUM | - | 0 |
-| +SCORE | 10 | 0 | 0 | 30 |
-| -SCORE | 23 | 0 | 49 | 9 |
-| TOTAL | -13 | 0 | -49 | 21 |
+| COMPACT | -- | DATUM | - | - |
+| +SCORE | 12 | 0 | 0 | 16 |
+| -SCORE | 16 | 0 | 49 | 27 |
+| TOTAL | -4 | 0 | -49 | -11 |
 
-The best concept selected is Design 4.
+The best concept selected is Design 2.
