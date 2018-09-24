@@ -45,7 +45,11 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 ## Task 2.7:  In the above table draw the selection path showing the concepts. Draw the four conceptual models below.
  
 ### Concept 1 : 
-![scanner_20180910_012005](https://user-images.githubusercontent.com/42432329/45840559-de47da00-bd34-11e8-9015-dc36e79c8879.jpg)
+![img-20180924-wa0013](https://user-images.githubusercontent.com/42432329/45949614-16dc0200-c01a-11e8-9fd4-25cc2ad6dc7d.jpg)
+![img-20180924-wa0012](https://user-images.githubusercontent.com/42432329/45949643-2c512c00-c01a-11e8-8c6c-8f994013897a.jpg)
+![img-20180924-wa0010](https://user-images.githubusercontent.com/42432329/45949661-3ecb6580-c01a-11e8-80d0-28380542a963.jpg)
+![img-20180924-wa0011](https://user-images.githubusercontent.com/42432329/45949733-8651f180-c01a-11e8-9686-fac588a1704c.jpg)
+
 
 1. its a machine that takes input of medicine from a keypad control.
 
