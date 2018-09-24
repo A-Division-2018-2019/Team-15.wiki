@@ -51,11 +51,11 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 
 2. pushes the selected product on a conveyor belt
 
-3. later the medicine is reached to the coustomer.
+3. later the medicine is reached to the customer through conveyor belt.
 
-4. billing done mannually 
+4. billing is done manually 
 
-5. medicine input and receive are at different stations.   
+5. medicine input and receiving are at done at different stations.   
 
 ### Concept 2 : 
 ![4444](https://user-images.githubusercontent.com/42432329/45840825-c0c74000-bd35-11e8-9248-290552bc10bd.jpg)
