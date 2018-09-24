@@ -20,3 +20,12 @@
 | TOTAL | -4 | 0 | -49 | -11 |
 
 The best concept selected is Design 2.
+
+### JUSTIFICATION:
+| DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
+| -------------- | --------- | ----------- | ------------- |
+| 1 | DISPENSE THE PRODUCT | 0 | its same as datum |
+| | MACHINE SHOULD BE QUICK | 7 | with conveyor belts product will be recived a little quick |
+| | MANUAL REFILLING | 5 | machine is big so refilling will need less time once loaded can be used for more time |
+| | ACCURACY | -8 | entering the required product and reciving the product will happen at 2 different places |
+| | COMPACT | -8 | machine is too big so need a lot of space |
