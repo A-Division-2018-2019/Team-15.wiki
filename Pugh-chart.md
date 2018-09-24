@@ -25,10 +25,10 @@ The best concept selected is Design 1.
 | DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 | -------------- | --------- | ----------- | ------------- |
 | 1 | DISPENSE THE PRODUCT | 0 | its same as datum |
-| | MACHINE SHOULD BE QUICK | 7 | with conveyor belts product will be received a little quick |
-| | MANUAL REFILLING | 5 | machine is big so refilling will need less time once loaded can be used for more time |
+| | MACHINE SHOULD BE QUICK | 7 | as the product is selected the machine drops the meds and through the slider |
+| | MANUAL REFILLING | 5 | refilling will need less time once loading is easy |
 | | ACCURACY | 0 | since its a manual control system the right product will be dispensed same as datum |
-| | COMPACT | -8 | machine is too big so need a lot of space |
+| | COMPACT | -8 | machine is a lill big so need some space |
 | 2 | DISPENSE THE PRODUCT | 0 | datum |
 | | MACHINE SHOULD BE QUICK | 0 | datum |
 | | MANUAL REFILLING | 0 | datum |
