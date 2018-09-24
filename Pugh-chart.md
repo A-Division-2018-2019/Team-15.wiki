@@ -13,21 +13,21 @@
 | DISPENSE THE PRODUCT | 0 | DATUM | 0 | - |
 | MACHINE SHOULD BE QUICK | + | DATUM | -- | -- |
 | MANUAL REFILLING | + | DATUM | - | 0 |
-| ACCURACY | - | DATUM | - | 0 |
+| ACCURACY | 0 | DATUM | - | 0 |
 | COMPACT | -- | DATUM | - | - |
 | +SCORE | 12 | 0 | 0 | 0 |
-| -SCORE | 16 | 0 | 31 | 27 |
-| TOTAL | -4 | 0 | -31 | -27 |
+| -SCORE | 8 | 0 | 31 | 27 |
+| TOTAL | 4 | 0 | -31 | -27 |
 
-The best concept selected is Design 2.
+The best concept selected is Design 1.
 
 ### JUSTIFICATION:
 | DESIGN IDEA NO | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 | -------------- | --------- | ----------- | ------------- |
 | 1 | DISPENSE THE PRODUCT | 0 | its same as datum |
-| | MACHINE SHOULD BE QUICK | 7 | with conveyor belts product will be recived a little quick |
+| | MACHINE SHOULD BE QUICK | 7 | with conveyor belts product will be received a little quick |
 | | MANUAL REFILLING | 5 | machine is big so refilling will need less time once loaded can be used for more time |
-| | ACCURACY | -8 | entering the required product and reciving the product will happen at 2 different places |
+| | ACCURACY | 0 | since its a manual control system the right product will be dispensed same as datum |
 | | COMPACT | -8 | machine is too big so need a lot of space |
 | 2 | DISPENSE THE PRODUCT | 0 | datum |
 | | MACHINE SHOULD BE QUICK | 0 | datum |
