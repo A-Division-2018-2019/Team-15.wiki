@@ -53,13 +53,11 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 
 1. its a machine that takes input of medicine from a keypad control.
 
-2. pushes the selected product on a conveyor belt
+2. pushes the selected product on the slider.
 
-3. later the medicine is reached to the customer through conveyor belt.
+3. medicine slides to the basket.
 
-4. billing is done manually .
-
-5. medicine input and receiving are at done at different stations.   
+4. billing is done manually .   
 
 ### Concept 2 : 
 ![4444](https://user-images.githubusercontent.com/42432329/45840825-c0c74000-bd35-11e8-9248-290552bc10bd.jpg)
