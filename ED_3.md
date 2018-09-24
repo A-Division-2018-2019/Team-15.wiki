@@ -44,3 +44,6 @@ The best concept selected is Design 1.
 | | MANUAL REFILLING | 0 | same as datum |
 | | ACCURACY | 0 | same as datum |
 | | COMPACT | -4 | it will be a little big than our datum |
+
+### SUB SYSTEMS
+
