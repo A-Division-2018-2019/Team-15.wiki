@@ -46,4 +46,5 @@ The best concept selected is Design 1.
 | | COMPACT | -4 | it will be a little big than our datum |
 
 ### SUB SYSTEMS
+![333333](https://user-images.githubusercontent.com/42836895/45951424-465a2280-bfb8-11e8-976f-9251bdde7366.PNG)
 
