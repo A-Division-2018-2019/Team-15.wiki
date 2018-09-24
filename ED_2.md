@@ -18,6 +18,10 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 | IV.Payment | 1.Token |
 | | 2.Manually |
 
+![sub](https://user-images.githubusercontent.com/42429153/45951068-c2d41c00-c01f-11e8-9441-1783f13fc720.PNG)
+
+
+
 ## Task 2.4: List of inputs, outputs of the system:
 
 | Input | Output |
