@@ -13,11 +13,11 @@
 | DISPENSE THE PRODUCT | 0 | DATUM | 0 | - |
 | MACHINE SHOULD BE QUICK | + | DATUM | -- | -- |
 | MANUAL REFILLING | + | DATUM | - | 0 |
-| ACCURACY | - | DATUM | - | ++ |
+| ACCURACY | - | DATUM | - | 0 |
 | COMPACT | -- | DATUM | - | - |
-| +SCORE | 12 | 0 | 0 | 16 |
+| +SCORE | 12 | 0 | 0 | 0 |
 | -SCORE | 16 | 0 | 31 | 27 |
-| TOTAL | -4 | 0 | -31 | -11 |
+| TOTAL | -4 | 0 | -31 | -27 |
 
 The best concept selected is Design 2.
 
@@ -34,8 +34,13 @@ The best concept selected is Design 2.
 | | MANUAL REFILLING | 0 | datum |
 | | ACCURACY | 0 | datum |
 | | COMPACT | 0 | datum |
-| 3 | DISPENSE THE PRODUCT | 0 |  |
-| | MACHINE SHOULD BE QUICK |  |  |
-| | MANUAL REFILLING |  |  |
-| | ACCURACY |  |  |
-| | COMPACT |  |  |
+| 3 | DISPENSE THE PRODUCT | 0 | same as datum |
+| | MACHINE SHOULD BE QUICK | -14 | pretty slow to pick and dispense the product |
+| | MANUAL REFILLING | -5 | since storage is big and wide manual refilling is tough |
+| | ACCURACY | -8 | machine is slow |
+| | COMPACT | -4 | size of the arm would be long as it needs to cover more area to pick products in room |
+| 4 | DISPENSE THE PRODUCT | -9 | its hydraulics so need some great force to dispense |
+| | MACHINE SHOULD BE QUICK | -14 | hydraulics need a lot of time to receive the force apply it to other end push the product |
+| | MANUAL REFILLING | 0 | same as datum |
+| | ACCURACY | 0 | same as datum |
+| | COMPACT | -4 | it will be a little big than our datum |
