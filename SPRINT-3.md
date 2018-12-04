@@ -18,3 +18,4 @@ Finally the arduino was connected to the eight channel relay which was in turn c
 ## Circuit Diagram: 
 ![cir](https://user-images.githubusercontent.com/42429153/49473454-2a84bf80-f838-11e8-9cfa-7ecafcfd7bad.PNG)
 ## Arduino Code: 
+![ary](https://user-images.githubusercontent.com/42429153/49473706-cd3d3e00-f838-11e8-9ad2-ed39ea1a4ebf.PNG)
