@@ -15,4 +15,6 @@ The next stage of our project was about ardunio and its connections that was goi
 
 # Building Phase:
 Finally the arduino was connected to the eight channel relay which was in turn connected to the DC motors using wires.The IR sensors were also connected to the arduino using the bread board.The app was made which would control the rotation of the motor and the rotation would stop if the the IR sensor would detect the medicine fallen.The planks were also attached to the outer box internally .
-## Circuit Diagram:  
+## Circuit Diagram: 
+![cir](https://user-images.githubusercontent.com/42429153/49473454-2a84bf80-f838-11e8-9cfa-7ecafcfd7bad.PNG)
+## Arduino Code: 
