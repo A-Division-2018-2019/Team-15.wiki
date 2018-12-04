@@ -1,1 +1,3 @@
 # FUNCTIONAL STRUCTURE:
+![pa](https://user-images.githubusercontent.com/42429153/49467024-7ed37380-f827-11e8-9b3b-1b30e293f7fb.PNG)
+# CLUSTERING OF ASSOCIATED SUBSYSTEM:
