@@ -25,5 +25,7 @@ Finally the arduino was connected to the eight channel relay which was in turn c
 ![img-20181204-wa0029](https://user-images.githubusercontent.com/42429153/49473901-463c9580-f839-11e8-8627-cfb32ca009c3.jpg)
 ## Finsihed product:
 ![screenshot_2018-12-04-23-55-19-488_com miui videoplayer](https://user-images.githubusercontent.com/42429153/49474033-a7fcff80-f839-11e8-89cf-54bb88f4ab25.png)
+# Testing:
+The test was successful as the medicine was dispensed when the particular button on the app was pressed and the rotation of the motor stopped as soon as the IR sensor detected the dispensed medicine.
 
 
