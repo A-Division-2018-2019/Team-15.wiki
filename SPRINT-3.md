@@ -1,1 +1,14 @@
-# 
+# Planning Phase:
+The next stage of our project was about ardunio and its connections that was going to power our machine and interfacing it to a bluetooth module and creating an app to controll it.
+## Bill Of Materials:
+| SL.NO. | Part Name | Material Used | Description | Quantity | Fabrication Process |
+| -------| --------- | ------------- | ----------- | -------- | ------------------- |
+| 1. | Ardunio board  | --- | Mega arduino board | 1 | --- |
+| 2. | 8 channel relay | --- | --- | 1 | --- |
+| 3. |  Bread board | --- | --- | 1 | --- |
+| 4. | IR sensors | --- | --- | 4 | --- |
+| 5. | connecting wires | copper | male to male and female to male connectors | 30 | --- |
+| 6. | Bluetooth Module | --- | --- | 1 | --- |
+#Flow Chart:
+# Building Phase:
+Finally the arduino was connected to the eight channel relay which was in turn connected to the DC motors using wires.The IR sensors were also connected to the arduino using the bread board.The app was made which would control the rotation of the motor and the rotation would stop if the the IR sensor would detect the medicine fallen.The planks were also attached to the outer box internally .  
