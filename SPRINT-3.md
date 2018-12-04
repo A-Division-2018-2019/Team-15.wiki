@@ -21,4 +21,5 @@ Finally the arduino was connected to the eight channel relay which was in turn c
 ![ary](https://user-images.githubusercontent.com/42429153/49473706-cd3d3e00-f838-11e8-9ad2-ed39ea1a4ebf.PNG)
 
 ![ary2](https://user-images.githubusercontent.com/42429153/49473769-f362de00-f838-11e8-821f-e4166b41b2ff.PNG)
+## Attaching planks and conections: 
 
