@@ -42,13 +42,13 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 
 ## 1.2 IDENTIFY CONSTRAINS 
 1. The machine should have a separate environment of itself(less than 30 Degree Celsius) .
-2. It should have something like a keypad or voice command or touch screen to enter or select the medicine and quantity.
+2. It should have something like a keypad or voice command or touch screen or app controlled to enter or select the medicine .
 3. Billing should be done separately and not by the machine.
-4.Machine should be of 3x2x4 feet .
+4.Machine should be of 40x50x40 cm .
 5. manufacturing cost <5000Rs.
 
 ## PROBLEM DEFINITION VERSION 1.2
-Build a machine for usage in a pharmacy for people which should dispense the product/medicine selected by the user, should be accurate , should  have quick response , machine should be refilled manually and it should be compact . The machine should have a separate environment of itself (less than 30 Degree C) so that the medicines inside stay safe, It should have a keypad or voice command or touch screen to enter or select the medicine and quantity, Billing should be done separately and not by the machine , the machine should be  3x2x4 feet  and  manufacturing cost of each machine should be under 5000Rs
+Build a machine for usage in a pharmacy for people which should dispense the product/medicine selected by the user, should be accurate , should  have quick response , machine should be refilled manually and it should be compact . The machine should have a separate environment of itself (less than 30 Degree C) so that the medicines inside stay safe, It should be controlled using an app or have a keypad or voice command or touch screen to enter or select the medicine and quantity, Billing should be done separately and not by the machine , the machine should be  40x50x40 cm  and  manufacturing cost of each machine should be under 5000Rs
 
 
 ## 1.3 ESTABLISH THE FUNCTIONS
@@ -59,6 +59,6 @@ Build a machine for usage in a pharmacy for people which should dispense the pro
 4. machine should accept payment through tokens
 
 ## PROBLEM DEFINITION VERSION 1.3
-Build a machine for usage in a pharmacy for people which should dispense the product/medicine selected by the user, should be accurate , should  have quick response , machine should be refilled manually . The machine should have a separate environment of itself (less than 30 Degree C) so that the medicines inside stay safe, It should have a keypad or voice command or touch screen to enter or select the medicine and quantity, Billing should be done separately and not by the machine , the machine should be  3x2x4 feet  and  manufacturing cost of each machine should be under 5000Rs, also display a receipt of all the products/medicines bought and refilling of medicine should be done manually  by some person and the machine should accept payment trough token system.
+Build a machine for usage in a pharmacy for people which should dispense the product/medicine selected by the user, should be accurate , should  have quick response , machine should be refilled manually . The machine should have a separate environment of itself  so that the medicines inside stay safe, It should be controlled using an app to enter or select the medicine. Billing should be done separately and not by the machine , the machine should be 40x50x40 cm in dimension  and  manufacturing cost of each machine should be under 5000Rs, the billing should be done by the pharmacist and refilling of medicine should be done manually  by some person .
 
 
