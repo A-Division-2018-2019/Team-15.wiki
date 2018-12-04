@@ -13,4 +13,6 @@ To install the motors to the planks,we had to cut the foam sheets as per require
 ### Attaching coils to the motors:
 ![img-20181204-wa0028](https://user-images.githubusercontent.com/42429153/49472044-75043d00-f834-11e8-8762-7fb52d9eb881.jpg)
 ### Fixing it to the planks:
+![img-20181204-wa0027](https://user-images.githubusercontent.com/42429153/49472212-d6c4a700-f834-11e8-9fb9-acfa336408c8.jpg)
+
   
