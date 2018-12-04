@@ -16,8 +16,6 @@ Based on our selected concept,our sprint 1 was all about building the outer box 
 The entire outer box of our machine was built by using L-clamps of 3" to fix any two adjacent surfaces and fixing them using nuts and bolts of 5 mm diameter.Then the inner planks ,which would act as compartments for placing the medicines ,were also fixed using L-clamps of 1" and 4mm nuts and bolts.
 ### Outer box:
 ![img_20181124_191318](https://user-images.githubusercontent.com/42429153/49470343-c827c100-f82f-11e8-9fa2-6955252ec227.jpg)
-![img_20181111_182457](https://user-images.githubusercontent.com/42429153/49470488-3cfafb00-f830-11e8-9e5e-83b390175acd.jpg)
-
-
+![saw](https://user-images.githubusercontent.com/42429153/49470824-35882180-f831-11e8-804e-06c526f5f07c.PNG)
 
 
