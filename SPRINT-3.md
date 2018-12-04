@@ -9,6 +9,10 @@ The next stage of our project was about ardunio and its connections that was goi
 | 4. | IR sensors | --- | --- | 4 | --- |
 | 5. | connecting wires | copper | male to male and female to male connectors | 30 | --- |
 | 6. | Bluetooth Module | --- | --- | 1 | --- |
-#Flow Chart:
+
+## Flow Chart:
+![fc](https://user-images.githubusercontent.com/42429153/49473344-d4b01780-f837-11e8-8153-3b4c2a88cefd.PNG)
+
 # Building Phase:
-Finally the arduino was connected to the eight channel relay which was in turn connected to the DC motors using wires.The IR sensors were also connected to the arduino using the bread board.The app was made which would control the rotation of the motor and the rotation would stop if the the IR sensor would detect the medicine fallen.The planks were also attached to the outer box internally .  
+Finally the arduino was connected to the eight channel relay which was in turn connected to the DC motors using wires.The IR sensors were also connected to the arduino using the bread board.The app was made which would control the rotation of the motor and the rotation would stop if the the IR sensor would detect the medicine fallen.The planks were also attached to the outer box internally .
+## Circuit Diagram:  
