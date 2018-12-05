@@ -1,6 +1,6 @@
 ## Task 2.1: PROBLEM  DEFINITION
 
-Build a machine for usage in a pharmacy for people which should dispense the product/medicine selected by the user, should be accurate, should have quick response, machine should be refilled manually. The machine should have a separate environment of itself (less than 30 Degree C) so that the medicines inside stay safe, It should have a keypad or voice command or touch screen to enter or select the medicine and quantity, Billing should be done separately and not by the machine , the machine should be  3x2x4 feet  and  manufacturing cost of each machine should be under 5000Rs, also display a receipt of all the products/medicines bought and refilling of medicine should be done manually  by some person and the machine should accept payment trough token system.
+Build a machine for usage in a pharmacy for people which should dispense the product/medicine selected by the user, should be accurate, should have quick response, machine should be refilled manually. The machine should have a separate environment of itself (less than 30 Degree C) so that the medicines inside stay safe, It should have a keypad or an app  or touch screen to enter or select the medicine and quantity, Billing should be done separately and not by the machine , the machine should be  40x50x40 cm  and  manufacturing cost of each machine should be under 5000Rs, also display a receipt of all the products/medicines bought and refilling of medicine should be done manually  by some person .
 
 ## Task 2.2:  CASE DIAGRAM: 
 
